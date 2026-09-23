@@ -1,0 +1,17 @@
+.nav-bar {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    color: #000;
+    background: #fff;
+    z-index: 23;
+}
+
+.return {
+    position: fixed;
+    left: 10px;
+    width: 25px;
+    height: 25px;
+    z-index: 24;
+
+}

@@ -1,0 +1,346 @@
+/**index.wxss**/
+
+.userinfo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+page {
+    overflow: hidden;
+    width: 750rpx;
+}
+
+.load {
+    z-index: 233;
+    position: fixed;
+    background: #fff;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.load .lo1 {
+    width: 80px;
+    margin-top: 15px;
+    height: 16px;
+}
+
+.load .lo2 {
+    width: 67px;
+    height: 100px;
+    position: fixed;
+    bottom: 40px;
+}
+
+.load .lo0 {
+    width: 250rpx;
+    height: 250rpx;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.anim {
+    width: 250rpx;
+    height: 250rpx;
+    border-radius: 125rpx;
+    overflow: hidden;
+    backface-visibility: hidden;
+    transform: translate3d(0, 0, 0);
+}
+
+.anim swiper-item {}
+
+.anim swiper-item image {
+    width: 250rpx;
+    height: 250rpx;
+}
+
+.ac {
+    width: 64rpx;
+    height: 64rpx;
+    position: absolute;
+    top: 100rpx;
+    right: 0px;
+}
+
+.userinfo-avatar {
+    width: 128rpx;
+    height: 128rpx;
+    margin: 20rpx;
+    border-radius: 50%;
+}
+
+.userinfo-nickname {
+    color: #aaa;
+}
+
+.usermotto {
+    margin-bottom: 200px;
+}
+
+.tab1 {
+    margin-top: 800rpx;
+    width: 700rpx;
+    border-radius: 14rpx;
+    overflow: hidden;
+    opacity: 0.5;
+}
+
+.m-class {
+    background-color: rgb(255, 255, 255);
+}
+
+.containers {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    position: relative;
+}
+
+image {
+    width: 50rpx;
+    height: 50rpx;
+}
+.in1_del{
+    width: 50rpx;
+    z-index: 2;
+    height: 50rpx;
+    position: relative;
+    left: 176rpx;
+    top: 21rpx;
+}
+.in1_sear{
+    width: 40rpx;
+    z-index: 2;
+    height: 40rpx;
+    top: 21rpx;
+    position: relative;
+    left: -234rpx;
+}
+.search >text{
+    position: relative;
+    top: 8px;
+    font-size: 32rpx;
+}
+.in1 input {
+    width: 470rpx;
+    height: 64rpx;
+    background: rgb(240, 240, 240);
+    border-radius: 32rpx;
+    position: absolute;
+    font-size: 26rpx;
+    left: 0;
+    margin-left: 40rpx;
+    top: 20rpx;
+    padding-left: 68rpx;
+}
+.in1_del_text{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 64rpx;
+    box-sizing: border-box;
+    border-radius: 32rpx;
+    margin-right: 60rpx;
+    position: absolute;
+    top: 20rpx;
+    right: -60rpx;
+
+}
+.in1_del_text>text{
+    font-size: 32rpx;
+}
+.list1{
+    display: flex;
+width: 100%;
+}
+.list1> image{
+    width: 20px;
+    position: relative;
+    height: 20px;
+    top: 12px;
+    margin-right: 3px;
+}
+.center {
+    color: #aeaeae;
+    margin-left: 0px;
+    background-color:  rgb(240, 240, 240);
+    font-size: 26rpx;
+    text-align: left;
+}
+
+.search {
+    width: 64rpx;
+    height: 250rpx;
+    border-radius: 32rpx;
+    margin-right: 60rpx;
+    position: absolute;
+    right: -60rpx;
+}
+
+.in1 {
+    margin-top: 28rpx;
+    height: 64rpx;
+    position: relative;
+    width: 676rpx;
+}
+
+.container3 {
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.ac1 {
+    width: 60vw;
+    height: 20vw;
+    position: absolute;
+    top: 280rpx;
+    right: 20%;
+}
+
+.cen view:nth-child(2) {
+    margin: 32rpx auto;
+    position: relative;
+    left: 10px;
+    font-size: 23rpx;
+    font-family: RTWSYueGoDemo-Regular, RTWSYueGoDemo;
+    font-weight: 400;
+    color: #FFFFFF;
+    letter-spacing: 18rpx;
+    text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.cen view:nth-child(3) {
+    font-size: 62px;
+    font-family: RTWSYueGoDemo-Regular, RTWSYueGoDemo;
+    font-weight: 400;
+    color: #FFFFFF;
+    text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.font4 {
+    height: 43px;
+    position: absolute;
+    bottom: 100rpx;
+    border-radius: 21px;
+    background-color: #fff;
+    opacity: 0.9;
+    color: #000;
+    font-size: 46rpx;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.font5 {
+    height: 17px;
+    font-size: 21rpx;
+    font-family: PingFangSC-Regular, PingFang SC;
+    font-weight: 400;
+    color: #FFFFFF;
+    line-height: 17px;
+    position: absolute;
+    bottom: 30rpx;
+}
+
+.cen {
+    justify-content: center;
+    height: auto;
+    position: relative;
+    top: -120rpx;
+}
+
+.read {
+    font-size: 22px;
+    font-family: PingFangSC-Regular, PingFang SC;
+    font-weight: 400;
+    color: #000;
+    line-height: 30px;
+    letter-spacing: 1px;
+}
+
+.list {
+    position: absolute;
+    width: 100vw;
+    background: #fff;
+    top: 212rpx;
+    z-index: 2;
+    padding: 12px 0;
+    display: flex;
+    margin-left: 20px;
+    align-items: center;
+    flex-direction: column;
+}
+.inVal{
+    position: absolute;
+    width: 100vw;
+    background: #fff;
+    top: 120rpx;
+    color: rgb(104,142,184);
+    z-index: 2;
+    padding: 12px 0;
+    display: flex;
+    justify-content: flex-start;
+    margin-left: 20px;
+    align-items: center;
+    border-bottom: 1px solid rgb(230,230,230);
+}
+.none{
+    width: 100vw;
+    position: absolute;
+    top: 212rpx;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.none>view:nth-child(1){
+    margin: 20px auto 5px;
+    font-size: 20px;
+}
+.none>view:nth-child(2){
+    margin-bottom: 10px;
+    font-size: 13px;
+    color:#c0bfbf
+}
+.none > image{
+    width: 90vw;
+}
+.search1{
+    width: 100vw;
+    height: 100vh;
+    z-index: 222;
+    position: fixed;
+    background-color: #fff;
+}
+.list_item {
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    width: 100%;
+    font-size: 14px;
+    height: 44px;
+    border-bottom: 1px solid rgb(230,230,230);
+}
+
+#bu {
+    width: 560rpx;
+    height: 64rpx;
+    background: #fff;
+    border-radius: 32rpx;
+    position: absolute;
+    left: 0;
+    opacity: 0;
+    text-align: center;
+}

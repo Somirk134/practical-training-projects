@@ -1,0 +1,14 @@
+<view class="font">
+	为您推荐
+</view>
+<view
+ class="activi"
+ bindtap="acti"
+ wx:for="{{activ}}"
+ data-index="{{item.id}}"
+>
+	<image class="pic" src='{{item.pictureUrl}}' />
+	<text class="font1">{{item.name}}</text>
+	<text class="font2">{{item.address}}</text>
+</view>
+

@@ -1,0 +1,7 @@
+15:20:25.818 [Thread-3] INFO  sys-user - [shutdownAsyncManager,31] - ====关闭后台任务任务线程池====
+15:28:20.540 [schedule-pool-1] INFO  sys-user - [run,54] - [127.0.0.1]内网IP[admin][Success][登录成功]
+15:42:41.862 [schedule-pool-3] INFO  sys-user - [run,54] - [127.0.0.1]内网IP[2026.9.3][Success][登录成功]
+15:49:45.596 [Thread-3] INFO  sys-user - [shutdownAsyncManager,31] - ====关闭后台任务任务线程池====
+16:51:05.204 [schedule-pool-1] INFO  sys-user - [run,54] - [127.0.0.1]内网IP[admin][Error][验证码错误]
+16:51:08.683 [schedule-pool-2] INFO  sys-user - [run,54] - [127.0.0.1]内网IP[admin][Success][登录成功]
+16:54:52.190 [Thread-3] INFO  sys-user - [shutdownAsyncManager,31] - ====关闭后台任务任务线程池====

@@ -1,0 +1,37 @@
+<!-- 加载图层 -->
+<view wx:if="{{isLoad}}" class="load">
+	<view class="lo0">
+		<view class="anim" style="width:{{wid+'rpx'}};height:{{hei+'rpx'}}">
+			<swiper style="height:{{hei+'rpx'}}" bindchange="finish" autoplay="{{autoplay}}" interval="{{300}}"
+				duration="{{300}}">
+				<block wx:for="{{aniP}}" wx:key="*this">
+					<swiper-item>
+						<image style="width:{{wid+'rpx'}};height:{{hei+'rpx'}}" src="{{item}}" />
+					</swiper-item>
+				</block>
+			</swiper>
+
+		</view>
+
+	</view>
+	<image class="lo1" src="../../assets/icon/load.png" />
+	<image class="lo2" src="../../assets/icon/gologo.png" />
+</view>
+<bg id="bg" class="bg" bgurl="{{bgurl}}">
+	<view class="containers " bindtap="listtap">
+		<view  class="container2 in1">
+
+			<image bindtap="acti" class="ac" src="../../assets/icon/acti.png" alt="活动" />
+		</view>
+
+		<view>
+			<image class="ac1" src="../../assets/icon/page.jpg" mode="aspectFit" />
+		</view>
+		<button class="font4 container2" bindtap="handleItemTap">
+			<view class="read">开始探索</view>
+		</button>
+		<view class="font5">
+		 山西农业大学
+		</view>
+	</view>
+</bg>

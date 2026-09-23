@@ -1,0 +1,8 @@
+{
+    "usingComponents": {
+        "TabBar": "/components/TabBar/TabBar",
+        "load":"/components/loading/loading"
+    },
+    "navigationStyle": "custom",
+    "navigationBarTitleText": "建筑可阅读"
+}

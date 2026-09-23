@@ -1,0 +1,16 @@
+<!--背景图-->
+<view class="containers">
+
+	<image
+	 animation="{{animationCloudData}}"
+	 bindload='bindload'
+	 id="theid"
+	 class="image"
+	 mode="heightFix"
+	 src='{{bgurl}}'
+	/>
+	<view class="up">
+		<slot/>
+	</view>
+</view>
+

@@ -1,0 +1,21 @@
+/* components/bg.wxss */
+
+.containers {
+    width: 750rpx;
+    height: 100vh;
+    overflow-x: hidden;
+}
+
+.image {
+    width: 750rpx;
+    height: 100%;
+    z-index: -3;
+    position: absolute;
+    overflow-x: hidden;
+}
+
+.up {
+    position: absolute;
+    width: 100%;
+    z-index: 33;
+}

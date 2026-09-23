@@ -1,0 +1,162 @@
+<!-- 自定义导航栏 -->
+<scroll-view scroll-y="{{!pullshow}}" style="height:100%">
+  <TabBar default-data="{{defaultData}}" navAl="{{navAl}}" navh="{{navh}}" navBack="{{navBack}}" />
+  <view style="opacity:{{isShow?1:0}}" class="container0">
+    <!-- 顶部背景图 -->
+    <view class="bg">
+      <image wx:if="{{coverList.length==1}}" bindload="picload" mode="widthFix" class="hp" src="{{coverList[0]}}" />
+      <swiper wx:if="{{coverList.length>1}}" autoplay="{{autoplay}}">
+        <swiper-item wx:for="{{coverList}}" wx:for-item="item">
+          <image src="{{item}}" mode="widthFix" style="width:100%;" bindload="picload"></image>
+        </swiper-item>
+      </swiper>
+    </view>
+    <view wx:if="{{share}}" class="share" bindtap="goindex">
+      <image src="../../assets/icon/gologo.png"></image>
+      <view>首页</view>
+    </view>
+    <!-- 名称地址介绍 -->
+    <view class="title container4">
+      <view class="text">
+        <view class="text-1">
+          {{zhshow==2 && succ.englishName ? succ.englishName : succ.name}}
+        </view>
+        <view class="text-2">
+          {{zhshow==2 ? succ.name : succ.englishName}}
+        </view>
+      </view>
+    </view>
+    <view class="action-bar" wx:if="{{moduleId!=912419}}">
+      <view class="action-icons">
+        <view wx:if="{{paudio}}" class="action-item">
+          <view class="action-item-inner">
+            <image bindtap="pullbottom" src="../../assets/icon/audio.png" class="vr" />
+            <view wx:if="{{zhshow==1}}">语音导览</view>
+            <view wx:if="{{zhshow==2}}" style="font-size:22rpx">Audio guide</view>
+          </view>
+        </view>
+        <view wx:if="{{showVr}}" class="action-item">
+          <view class="action-item-inner">
+            <image bindtap="vr" src="../../assets/icon/myvr.png" class="vr" />
+            <view wx:if="{{zhshow==1}}">VR漫游</view>
+            <view wx:if="{{zhshow==2}}" style="font-size:22rpx">VR tour</view>
+          </view>
+        </view>
+        <view class="action-item">
+          <view class="action-item-inner" bindtap="mymap">
+            <image src="../../assets/icon/nav.png" class="vr" />
+            <view wx:if="{{zhshow==1}}">景点导航</view>
+            <view wx:if="{{zhshow==2}}" style="font-size:20rpx">Site Navigation</view>
+          </view>
+        </view>
+      </view>
+      <view wx:if="{{showLangSwitch}}" class="lang-switch">
+        <view class="zh-en" wx:if="{{zhshow==1}}">
+          <view class="zh-en-active">中</view>
+          <view class="noactive " bindtap="changezh" data-gid="2">EN</view>
+        </view>
+        <view class="zh-en" wx:if="{{zhshow==2}}">
+          <view class="noactive1" bindtap="changezh" data-gid="1">中</view>
+          <view class="zh-en-active1">EN</view>
+        </view>
+      </view>
+    </view>
+    <view wx:if="{{succ.level||succ.remarks||succ.chineseOpenTime||succ.ticket||succ.phoneNumber}}">
+      <view class="attractions" wx:if="{{zhshow==1}}">
+        <!-- <view class="att-title">景点信息</view> -->
+        <view class="att-item" wx:if="{{succ.level}}">
+          <view class="item-1">保护级别</view>
+          <view class="item-2">{{succ.level}}</view>
+        </view>
+        <view class="att-item" wx:if="{{succ.remarks}}">
+          <view class="item-1">建筑地址</view>
+          <view class="item-2">{{succ.remarks}}</view>
+        </view>
+        <view class="att-item" wx:if="{{succ.chineseOpenTime}}">
+          <view class="item-1">开放时间</view>
+          <view class="item-2">{{succ.chineseOpenTime}}</view>
+        </view>
+        <view class="att-item" wx:if="{{succ.ticket}}">
+          <view class="item-1">门票信息</view>
+          <view class="item-2">{{succ.ticket}}</view>
+        </view>
+        <view class="att-item" wx:if="{{succ.phoneNumber}}">
+          <view class="item-1">联系电话</view>
+          <view class="item-2">{{succ.phoneNumber}}</view>
+        </view>
+      </view>
+    </view>
+    <view wx:if="{{succ.englishLevel||succ.address||succ.englishOpenTime||succ.englishTicket||succ.phoneNumber}}">
+      <view class="attractions" wx:if="{{zhshow==2}}">
+        <!-- <view class="att-title en-title">Practical information</view> -->
+        <view class="att-item1" wx:if="{{succ.englishLevel}}">
+          <view class="item-3">Honors</view>
+          <view class="item-4">{{succ.englishLevel}}</view>
+        </view>
+        <view class="att-item1" wx:if="{{succ.address}}">
+          <view class="item-3">Location</view>
+          <view class="item-4">{{succ.address}}</view>
+        </view>
+        <view class="att-item1" wx:if="{{succ.englishOpenTime}}">
+          <view class="item-3">Opening hours</view>
+          <view class="item-4">{{succ.englishOpenTime}}</view>
+        </view>
+        <view class="att-item1" wx:if="{{succ.englishTicket}}">
+          <view class="item-3">Tickets</view>
+          <view class="item-4">{{succ.englishTicket}}</view>
+        </view>
+        <view class="att-item1" wx:if="{{succ.phoneNumber}}">
+          <view class="item-3">Contact number</view>
+          <view class="item-4">{{succ.phoneNumber}}</view>
+        </view>
+
+      </view>
+    </view>
+
+    <view class="figures" wx:if="{{humanList}}">
+      <view class="figures-tit">历史人物</view>
+      <view class="figures-content">
+        <view class="figures-item" bindtap="goFigures" wx:for="{{humanList}}" wx:key="id" wx:for-index="index" wx:for-item="item" data-gid='{{item.id}}'>
+          <view class="figures-image">
+            <image src="{{item.photo}}"></image>
+          </view>
+          <view class="figures-name">{{item.name}}</view>
+        </view>
+      </view>
+    </view>
+    <!-- 详细介绍 -->
+    <image src="../../assets/icon/shoppingG.png" style="width: 664rpx;" mode="widthFix" wx:if="{{moduleId==912419}}" bindtap="goShopp">
+    </image>
+    <view class="content" wx:if="{{hasIntro}}">
+      <view class="border" wx:if="{{moduleId!=912419}}"></view>
+      <mp-html wx:if="{{displayHtml}}" preview-img="{{false}}" bindlinktap="linktap" content="{{displayHtml}}" copy-link="{{false}}" />
+    </view>
+    <view class="activity-goapp">
+      <view wx:if="{{succ.activity==1}}" class="activity" bindtap="goactivity">{{succ.activityName}}</view>
+      <view class="goapp" wx:if="{{isAppointment}}">
+        <image src="../../assets/icon/go1.png" mode="widthFix" bindtap="goapp">
+        </image>
+      </view>
+    </view>
+
+    <view class="paudio" wx:if="{{pullshow}}">
+      <view class="paudio-tit">
+        <view>音频列表</view>
+        <image src="../../assets/icon/close.png" bindtap="offpull"></image>
+      </view>
+      <view class="paudio-content">
+        <!-- <scroll-view style="max-height:320rpx;" scroll-y> -->
+        <view class="paudio-item" wx:for="{{paudioList}}" wx:key="url" wx:for-index="index" wx:for-item="item">
+          <view class="paudio-item-name" wx:if="{{paudioindex==index&&isplay==true}}" bindtap="stop">{{item.name}}
+          </view>
+          <view class="paudio-item-name1" wx:if="{{paudioindex!=index||isplay==false}}" bindtap="changepaudio" data-gid='{{index}}'>{{item.name}}</view>
+          <image wx:if="{{paudioindex==index&&isplay==true}}" src="../../assets/icon/pay1.png" bindtap="stop">
+          </image>
+        </view>
+        <view wx:if="{{paudioList.length==1}}" style="height:40rpx"></view>
+      </view>
+      <!-- </scroll-view> -->
+
+    </view>
+  </view>
+</scroll-view>

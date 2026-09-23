@@ -1,0 +1,14 @@
+<view class="museum">
+  <view class="museum-data">
+    <view wx:for="{{museumList}}" class="museum-item">
+				<image src="{{item.cover}}" alt="" bindtap="gomuseum" data-index="{{item.id}}"></image>
+				<view class="item-title ellipsis">{{item.name}}</view>
+				<view class="item-subtitle ellipsis">{{item.tittle}}</view>
+				<view class="item-num">
+					<image src="../../assets/icon/eyes.png" alt="" mode="widthFix"></image>
+					{{item.count}}
+				</view>
+			</view>
+  </view>
+	<view class="nomore">没有更多了~</view>
+</view>

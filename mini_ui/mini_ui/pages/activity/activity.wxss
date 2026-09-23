@@ -1,0 +1,58 @@
+.activi {
+    height: auto;
+    margin: 0 0 40px 0;
+    background-color: #fff;
+    border-radius: 10px;
+    position: relative;
+    /* margin-bottom: 40rpx; */
+    flex-direction: column;
+    display: flex;
+    width: 660rpx;
+    position: relative;
+    box-shadow: 0 10px 20px rgba(24, 23, 23, 0.3);
+}
+
+.pic {
+    border-radius: 10px 10px 0 0;
+    height: 700rpx;
+    width: 660rpx;
+}
+
+.font {
+    align-self: start;
+    margin: 45rpx;
+    font-size: 44rpx;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.font1 {
+    display: block;
+    margin: 10rpx 20rpx 5px;
+    font-size: 38rpx;
+    font-family: PingFangSC-Regular, PingFang SC;
+    font-weight: 550;
+    color: #000000;
+    line-height: 50rpx;
+}
+
+.font2 {
+    margin: 0 20rpx 15rpx;
+    display: block;
+    word-wrap: break-word;
+    word-break: break-all;
+    white-space: pre-line;
+    font-size: 24rpx;
+    font-family: PingFangSC-Regular, PingFang SC;
+    font-weight: 400;
+    color: #8f8f8f;
+    line-height: 30rpx;
+}
+
+page {
+    display: flex;
+    height: auto;
+    /* justify-content: space-around; */
+    align-items: center;
+    flex-direction: column;
+}

@@ -1,0 +1,45 @@
+<TabBar default-data="{{defaultData}}" />
+<load wx:if="{{isload}}" mask="{{0.7}}" />
+<view class="container">
+	<canvas style="position:fixed;top:-1333px;left:1222px" canvas-id='attendCanvasId' class='myCanvas' />
+	<view class="recommend container4">
+		<text class="re_title">识别结果推荐</text>
+		<view bindtap="read" data-index="{{id}}" class="picture container1">
+			<image class="im" src="{{reimg}}" />
+			<view class="container3 item1">
+
+				<text class="font11">{{retitle}}</text>
+			</view>
+		</view>
+	</view>
+	<view class='case-page'>
+		<view class="list_title">相似景点</view>
+		<view class='list-masonry'>
+			<view
+			 bindtap="read"
+			 class='item-masonry'
+			 wx:for="{{note}}"
+			 wx:key="id"
+			 data-index="{{item.id}}"
+			>
+				<image
+				 src='{{item.pictureUrl}}'
+				 mode='widthFix'
+				/>
+
+				<text
+				class="font1"
+				>{{item.name}}
+				</text>
+				<text class="font2">{{item.address}}</text>
+			</view>
+		</view>
+	</view>
+	<view class="pic">
+		<view class="container3 item" bindtap="upPicture">
+			<text class='iconfont icon-paizhao' style='font-size:64rpx;'/>
+			<text class="font12">重新识别</text>
+		</view>
+	</view>
+</view>
+

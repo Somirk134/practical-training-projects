@@ -1,0 +1,67 @@
+<!-- 自定义导航栏 -->
+<scroll-view scroll-y="{{!pullshow}}" style="height:100%">
+  <TabBar default-data="{{defaultData}}" navAl="{{navAl}}" navh="{{navh}}" navBack="{{navBack}}" />
+  <view style="opacity:{{isShow?1:0}}" class="container0">
+    <!-- 顶部背景图 -->
+    <view class="bg">
+      <image wx:if="{{coverList.length==1}}" bindload="picload" mode="widthFix" class="hp" src="{{coverList[0]}}" />
+      <swiper wx:if="{{coverList.length>1}}" autoplay="{{autoplay}}">
+        <swiper-item wx:for="{{coverList}}" wx:for-item="item">
+          <image src="{{item}}" mode="widthFix" style="width:100%;" bindload="picload"></image>
+        </swiper-item>
+      </swiper>
+    </view>
+    <view wx:if="{{share}}" class="share" bindtap="goindex">
+      <image src="../../assets/icon/gologo.png"></image>
+      <view>首页</view>
+    </view>
+    <!-- 名称地址介绍 -->
+    <view class="title container4">
+      <view class="text">
+        <view class="text-1">
+          {{succ.name}}
+        </view>
+        <view class="text-2">
+          {{succ.englishName}}
+        </view>
+      </view>
+    </view>
+
+    <view>
+      <view class="zh-en" wx:if="{{zhshow==1}}">
+        <view class="zh-en-active">中</view>
+        <view class="noactive " bindtap="changezh" data-gid='2'>EN</view>
+      </view>
+      <view class="zh-en" wx:if="{{zhshow==2}}">
+        <view class="noactive1" bindtap="changezh" data-gid='1'>中</view>
+        <view class="zh-en-active1">EN</view>
+      </view>
+    </view>
+
+    <view class="attractions">
+      <view class="att-item" wx:if="{{succ.remarks}}">
+        <view class="item-1">活动地址</view>
+        <view class="item-2">{{succ.remarks}}</view>
+      </view>
+    </view>
+
+    <!-- 详细介绍 -->
+    <image src="../../assets/icon/shoppingG.png" style="width: 664rpx;" mode="widthFix" wx:if="{{moduleId==912419}}"
+      bindtap="goShopp">
+    </image>
+    <view class="content">
+      <view class="border" wx:if="{{moduleId!=912419}}"></view>
+      <mp-html preview-img="{{false}}" bindlinktap="linktap" content="{{html}}" copy-link="{{false}}" />
+    </view>
+  </view>
+  <view class="getuser" wx:if="{{proshow}}">
+    <view class="getuser-inner">
+      <image src="../../assets/icon/gologo.png" mode="widthFix"></image>
+      <view style="display:flex">
+        <button class="nosumbit" style="width:200rpx;" bindtap="nosumbit">取消</button>
+        <button open-type="getPhoneNumber" bindgetphonenumber="getPhoneNumber" style="width:200rpx" class="yessumbit"
+          bindtap="nosumbit">登录</button>
+      </view>
+    </view>
+  </view>
+</scroll-view>

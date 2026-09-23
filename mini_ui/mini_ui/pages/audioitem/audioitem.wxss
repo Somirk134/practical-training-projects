@@ -1,0 +1,105 @@
+.con {
+  width: 100%;
+  min-height: 100%;
+  background-color: #3e5151;
+  padding: 0 40rpx;
+  box-sizing: border-box;
+}
+
+.music {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.ganimage {
+  position: absolute;
+  top: 180rpx;
+  z-index: 10;
+  left: 50%;
+}
+
+.appname {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 40rpx;
+  text-align: center;
+  flex-wrap: wrap;
+  color: #fff;
+}
+
+.appname view {
+  width: 100%;
+}
+
+.myprogress {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 30rpx;
+}
+
+.audioname {
+  width: 100%;
+  margin-top: 40rpx;
+  background-color: #364b4b;
+  color: #fff;
+  border-radius: 20rpx;
+  font-size: 25rpx;
+  padding: 40rpx 45rpx;
+  box-sizing: border-box;
+
+}
+
+.audioname_title {
+  background-color: #4e6665;
+  width: 100rpx;
+  text-align: center;
+  border-radius: 20rpx;
+  font-size: 20rpx;
+  margin-right: 18rpx;
+  line-height: 40rpx;
+}
+
+.audio_post {
+  width: 470rpx;
+  height: 470rpx;
+  margin-top: 300rpx;
+  /* margin: 50rpx auto; */
+  border-radius: 50%;
+}
+
+/* 旋转的样式 */
+.music_on {
+  animation: audio-rotate 8s linear infinite;
+}
+
+.music_on1 {
+  transform: rotateZ(30deg);
+  transform-origin:0 0;
+}
+.audio_control {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+
+}
+
+.audio_control button {
+  width: 200rpx;
+  height: 80rpx;
+  line-height: 80rpx;
+}
+
+/* 旋转动画 */
+@keyframes audio-rotate {
+  0% {
+    transform: rotateZ(0deg);
+  }
+
+  100% {
+    transform: rotateZ(360deg);
+  }
+}

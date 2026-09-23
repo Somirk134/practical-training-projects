@@ -1,0 +1,89 @@
+/**app.wxss**/
+
+@import "./assets/icon/iconfont.wxss";
+.ellipsis{
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+.container {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 200rpx 0;
+    box-sizing: border-box;
+}
+
+.container0 {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+text {
+    font-family: MicroSoft yahei;
+}
+
+
+/* 中心 */
+
+.container1 {
+    /* height: 100%; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* padding: 200rpx 0; */
+    box-sizing: border-box;
+}
+
+
+/* 横 */
+
+.container2 {
+    /* height: 100%; */
+    /* width: 100%; */
+    display: flex;
+    /* flex-direction: column; */
+    align-items: center;
+    justify-content: center;
+    /* background-color: #fff; */
+    /* padding: 200rpx 0; */
+    box-sizing: border-box;
+}
+
+
+/* 中心 满宽 */
+
+.container3 {
+    /* height: 100%; */
+    width: 100%;
+    display: flex;
+    /* flex-direction: column; */
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    /* padding: 200rpx 0; */
+    box-sizing: border-box;
+}
+
+
+/* 左 */
+
+.container4 {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-around;
+    box-sizing: border-box;
+}
+
+page {
+    height: 100%;
+}

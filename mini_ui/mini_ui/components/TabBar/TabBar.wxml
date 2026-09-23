@@ -1,0 +1,10 @@
+<!-- 自定义顶部栏 -->
+<view wx:if="{{navAl}}" class="nav-bar" style="height:{{navBarHeight}}px;" />
+<image
+ class="return"
+ bindtap="reBack"
+ src="../../assets/icon/return.png"
+ style="top:{{reHeight}}px"
+/>
+<view wx:if="{{navh}}" style="height:{{navBarHeight}}px; width:100%; opacity:0" />
+

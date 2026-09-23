@@ -1,0 +1,171 @@
+.loader {
+    --background: linear-gradient(135deg, #23c4f8, #275efe);
+    --shadow: rgba(39, 94, 254, 0.28);
+    --text: #6c7486;
+    --page: rgba(255, 255, 255, 0.36);
+    --page-fold: rgba(255, 255, 255, 0.52);
+    --duration: 3s;
+    width: 100vw;
+    z-index: 343;
+    height: 100vh;
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    top: 0;
+    /* transform: translateX(-50%) translateY(-50%); */
+    
+    /* border-radius: 10px; */
+
+    left: 0;
+}
+
+.loader>view {
+    box-shadow: 0 5px 8px rgba(39, 94, 254, 0.28);
+    border-radius: 7px;
+    position: relative;
+    z-index: 1;
+    perspective: 600px;
+    background-image: var(--background);
+    --background: linear-gradient(135deg, #23c4f8, #275efe);
+    --shadow: rgba(39, 94, 254, 0.28);
+    --text: #6c7486;
+    --page: rgba(255, 255, 255, 0.36);
+    --page-fold: rgba(255, 255, 255, 0.52);
+    --duration: 3s;
+    width: 100px;
+    height: 70px;
+    font-variant: simplified;
+    background-image: var(--background);
+}
+
+.loader>view>view {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    position: relative;
+}
+
+.loader>view>view>view {
+    --r: 180deg;
+    --o: 0;
+    --c: var(--page);
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    transform-origin: 100% 50%;
+    color: rgba(255, 255, 255, 0.36);
+    opacity: 0.26;
+    transform: rotateY(var(--r));
+    animation: var(--duration) ease infinite;
+}
+
+.loader>view>view>view:nth-child(2) {
+    --c: var(--page-fold);
+    animation-name: page-2;
+}
+
+.loader>view>view>view:nth-child(3) {
+    --c: var(--page-fold);
+    animation-name: page-3;
+}
+
+.loader>view>view>view:nth-child(4) {
+    --c: var(--page-fold);
+    animation-name: page-4;
+}
+
+.loader>view>view>view:nth-child(5) {
+    --c: var(--page-fold);
+    animation-name: page-5;
+}
+
+.loader>view>view>view image {
+    width: 45px;
+    height: 60px;
+    display: block;
+}
+
+.loader>view>view>view:nth-child(1) {
+    --r: 0deg;
+    --o: 1;
+}
+
+.loader>view>view>view:nth-child(6) {
+    --o: 1;
+}
+
+
+
+@keyframes page-2 {
+    0% {
+        transform: rotateY(180deg);
+        opacity: 0.26;
+    }
+    20% {
+        opacity: 0.85;
+    }
+    35%,
+    100% {
+        opacity: 0.26;
+    }
+    50%,
+    100% {
+        transform: rotateY(0deg);
+    }
+}
+
+@keyframes page-3 {
+    15% {
+        transform: rotateY(180deg);
+        opacity: 0.26;
+    }
+    35% {
+        opacity: 0.85;
+    }
+    50%,
+    100% {
+        opacity: 0.26;
+    }
+    65%,
+    100% {
+        transform: rotateY(0deg);
+    }
+}
+
+@keyframes page-4 {
+    30% {
+        transform: rotateY(180deg);
+        opacity: 0.26;
+    }
+    50% {
+        opacity: 0.85;
+    }
+    65%,
+    100% {
+        opacity: 0.26;
+    }
+    80%,
+    100% {
+        transform: rotateY(0deg);
+    }
+}
+
+@keyframes page-5 {
+    45% {
+        transform: rotateY(180deg);
+        opacity: 0.26;
+    }
+    65% {
+        opacity: 0.85;
+    }
+    80%,
+    100% {
+        opacity: 0.26;
+    }
+    95%,
+    100% {
+        transform: rotateY(0deg);
+    }
+}

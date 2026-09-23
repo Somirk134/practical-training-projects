@@ -1,0 +1,19 @@
+<!--pages/figures/figures.wxml-->
+<view class="con">
+  <view class="avt">
+    <view class="avt-image">
+      <image src="{{datalist.photo}}">I</image>
+    </view>
+    <view class="avt-text">
+      <view style="font-size:38rpx;font-weight:800">{{datalist.name}}</view>
+      <view style="font-size:30rpx">{{datalist.date}}</view>
+    </view>
+  </view>
+  <view class="content">
+    <text>
+      {{datalist.content}}
+    </text>
+
+
+  </view>
+</view>

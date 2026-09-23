@@ -1,0 +1,6 @@
+{
+  "usingComponents": {
+    "load": "/components/loading/loading"
+  },
+  "navigationBarTitleText": "建筑可阅读"
+}

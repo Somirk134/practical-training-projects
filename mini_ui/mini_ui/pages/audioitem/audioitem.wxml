@@ -1,0 +1,45 @@
+<view class="con">
+  <image src="../../assets/icon/audiore.png" bindtap="close"
+    style="position:fixed;height:25px;top:{{reHeight}}px;z-index:10" mode="heightFix"></image>
+
+  <view class="music">
+    <image src="../../assets/icon/gan.png" mode="widthFix" style="width:250rpx" class='ganimage {{music_playing?"music_on1":""}}'></image>
+    <view bindtap="mypausePay">
+      <image src="../../assets/icon/music.png" alt="" mode="widthFix"
+        style="animation-play-state:{{music_playing?'running':'paused'}}" class='audio_post{{music_on?" music_on":""}}'>
+      </image>
+    </view>
+
+  </view>
+  <view class="appname">
+    <view style="font-size:40rpx;letter-spacing:10rpx;">{{succ.name}}</view>
+    <view style="font-size:25rpx;margin-top:5rpx">{{succ.englishName}}</view>
+  </view>
+  <progress percent="{{percent}}" stroke-width="3" color="#a78d60" class="myprogress"
+    backgroundColor="rgba(255, 255, 255, 0.1)" border-radius="5" />
+  <view style="color:#fff;display:flex;justify-content: space-between;font-size:20rpx;margin-top:20rpx">
+    <view>{{currentTime}}</view>
+    <view>{{duration}}</view>
+  </view>
+  <!-- <view style="display:flex;justify-content: center;height:100rpx">
+    <image wx:if="{{isplay}}" src="../../assets/icon/m_pause.png" bindtap="mypause" style="width:100rpx;height:100rpx;">
+    </image>
+    <image wx:else src="../../assets/icon/m_pay.png" bindtap="mypay" style="width:100rpx;height:100rpx;"></image>
+  </view> -->
+  <view class="audioname">
+    <view style="margin-bottom:20rpx;display:flex;align-items:center;">
+      <view class="audioname_title">主题</view>
+      <view style="font-size:35rpx" wx:if="{{audiolist.theme}}">{{audiolist.theme}}</view>
+    </view>
+    <view style="margin-bottom:35rpx;display:flex;align-items:center;">
+      <view class="audioname_title">讲述人</view>
+      <view style="font-size:35rpx" wx:if="{{audiolist.people}}">{{audiolist.people}}</view>
+    </view>
+    <view style="width:100%;border-top:1px dashed #203131;padding-top:30rpx;line-height:40rpx;">
+      <view wx:if="{{audiolist.content}}">{{audiolist.content}}</view>
+
+    </view>
+  </view>
+  <view style="width:100%;height:20rpx">
+  </view>
+</view>

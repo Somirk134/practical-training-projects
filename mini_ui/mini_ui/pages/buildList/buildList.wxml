@@ -1,0 +1,44 @@
+<view class="page">
+  <load wx:if="{{isLoad}}" />
+
+  <!-- 顶部：搜索 + 分类 -->
+  <view class="header">
+    <view class="search-bar">
+      <image class="near-icon" src="../../assets/icon/late.png" mode="heightFix" bindtap="switchCategory"
+        data-index="{{1}}" />
+      <view class="search-input-wrap">
+        <input class="search-input" type="text" value="{{keyword}}" placeholder="请输入关键字搜索建筑"
+          placeholder-class="search-placeholder" confirm-type="search" bindinput="onSearchInput"
+          bindconfirm="doSearch" />
+        <image wx:if="{{keyword}}" class="search-clear" src="../../assets/icon/del1.png" bindtap="clearSearch" />
+      </view>
+      <view class="search-btn" bindtap="doSearch">搜索</view>
+    </view>
+
+    <scroll-view class="category-bar" scroll-x="true" enhanced show-scrollbar="{{false}}">
+      <view wx:for="{{categories}}" wx:key="id" wx:if="{{item.id !== -2}}"
+        class="category-item {{activeIndex === index ? 'active' : ''}}" data-index="{{index}}" bindtap="switchCategory">
+        {{item.name}}
+      </view>
+    </scroll-view>
+  </view>
+
+  <!-- 列表 -->
+  <scroll-view class="list-scroll" scroll-y="true" bindscrolltolower="onScrollBottom" lower-threshold="200">
+    <view class="waterfall">
+      <view class="card" wx:for="{{list}}" wx:key="id" bindtap="gotoDetail" data-id="{{item.id}}">
+        <view class="vr-tag" wx:if="{{item.vrId && item.status !== 0}}">VR</view>
+        <image class="card-pic" src="{{item.pictureUrl}}" mode="widthFix" />
+        <view class="card-info">
+          <text class="card-name">{{item.name}}</text>
+          <text class="card-sub">{{item.englishName}}</text>
+          <text wx:if="{{isNearby}}" class="card-distance">{{item.distance}}</text>
+        </view>
+      </view>
+    </view>
+
+    <view wx:if="{{loading}}" class="footer-tip">加载中...</view>
+    <view wx:elif="{{!hasMore && list.length > 0}}" class="footer-tip">— 我是有底线滴 —</view>
+    <view wx:elif="{{!loading && list.length === 0}}" class="footer-tip empty">暂无数据</view>
+  </scroll-view>
+</view>

@@ -1,0 +1,2 @@
+17:59:25.417 [schedule-pool-1] INFO  sys-user - [run,54] - [127.0.0.1]内网IP[admin][Success][登录成功]
+17:59:34.943 [Thread-3] INFO  sys-user - [shutdownAsyncManager,31] - ====关闭后台任务任务线程池====

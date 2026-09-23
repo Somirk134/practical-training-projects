@@ -1,0 +1,61 @@
+.museum {
+  width: 100%;
+  min-height: 100%;
+  margin: 0 auto;
+  padding: 40rpx 10rpx 0 10rpx;
+  box-sizing: border-box;
+}
+
+.museum-data {
+  width: 100%;
+  overflow-x: scroll;
+  display: flex;
+  flex-wrap: wrap;
+  padding-bottom: 50rpx;
+}
+
+.museum-item {
+  width: 50%;
+  padding: 0 10rpx;
+  box-sizing: border-box;
+  margin-bottom: 30rpx;
+}
+
+.museum-item image {
+  width: 100%;
+  height: 180rpx;
+  border-radius: 15rpx;
+}
+
+.item-title {
+  font-weight: 700;
+  color: #000128;
+}
+
+.item-subtitle {
+  color: #a1a0ac;
+  font-size: 25rpx;
+  margin-top: 5rpx;
+}
+
+.item-num {
+  display: flex;
+  align-items: center;
+  color: #a1a0ac;
+  font-size: 25rpx;
+  margin-top: 10rpx;
+}
+
+.item-num image {
+  width: 30rpx;
+  margin-right: 10rpx;
+
+}
+
+.nomore{
+  width: 100%;
+  padding-bottom: 40rpx;
+  text-align: center;
+  color: #a1a0ac;
+  font-size: 28rpx;
+}

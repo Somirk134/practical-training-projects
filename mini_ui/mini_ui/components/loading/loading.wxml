@@ -1,0 +1,33 @@
+<view class="loader" style="background-color: rgba(0, 0, 0,{{mask}});">
+	<view>
+		<view>
+			<view>
+
+				<image src="../../assets/icon/page.jpg" />
+			</view>
+			<view>
+				<image src="../../assets/icon/page.jpg" alt=" " />
+
+			</view>
+			<view>
+				<image src="../../assets/icon/page.jpg" alt=" " />
+
+			</view>
+			<view>
+				<image src="../../assets/icon/page.jpg" alt=" " />
+
+			</view>
+			<view>
+				<image src="../../assets/icon/page.jpg" alt=" " />
+
+			</view>
+			<view>
+				<image src="../../assets/icon/page.jpg" alt=" " />
+
+			</view>
+		</view>
+	</view>
+
+
+</view>
+

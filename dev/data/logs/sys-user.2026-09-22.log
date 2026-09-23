@@ -1,0 +1,16 @@
+08:18:14.564 [schedule-pool-1] INFO  sys-user - [run,54] - [127.0.0.1]内网IP[admin][Success][登录成功]
+09:29:09.831 [schedule-pool-3] INFO  sys-user - [run,54] - [127.0.0.1]内网IP[local-dev-openid][Success][登录成功]
+09:29:09.842 [schedule-pool-1] INFO  sys-user - [run,54] - [127.0.0.1]内网IP[local-dev-openid][Success][登录成功]
+19:49:03.058 [schedule-pool-1] INFO  sys-user - [run,54] - [127.0.0.1]内网IP[local-dev-openid][Success][登录成功]
+19:49:03.058 [schedule-pool-2] INFO  sys-user - [run,54] - [127.0.0.1]内网IP[local-dev-openid][Success][登录成功]
+20:16:47.647 [schedule-pool-3] INFO  sys-user - [run,54] - [127.0.0.1]内网IP[local-dev-openid][Success][登录成功]
+20:16:47.648 [schedule-pool-5] INFO  sys-user - [run,54] - [127.0.0.1]内网IP[local-dev-openid][Success][登录成功]
+20:24:36.590 [Thread-3] INFO  sys-user - [shutdownAsyncManager,31] - ====关闭后台任务任务线程池====
+20:25:00.062 [schedule-pool-2] INFO  sys-user - [run,54] - [127.0.0.1]内网IP[local-dev-openid][Success][登录成功]
+20:25:00.062 [schedule-pool-1] INFO  sys-user - [run,54] - [127.0.0.1]内网IP[local-dev-openid][Success][登录成功]
+20:43:09.267 [Thread-3] INFO  sys-user - [shutdownAsyncManager,31] - ====关闭后台任务任务线程池====
+20:43:27.530 [schedule-pool-2] INFO  sys-user - [run,54] - [127.0.0.1]内网IP[local-dev-openid][Success][登录成功]
+20:43:27.530 [schedule-pool-1] INFO  sys-user - [run,54] - [127.0.0.1]内网IP[local-dev-openid][Success][登录成功]
+21:49:03.457 [schedule-pool-2] INFO  sys-user - [run,54] - [127.0.0.1]内网IP[local-dev-openid][Success][登录成功]
+21:49:03.533 [schedule-pool-1] INFO  sys-user - [run,54] - [127.0.0.1]内网IP[local-dev-openid][Success][登录成功]
+22:12:51.213 [Thread-3] INFO  sys-user - [shutdownAsyncManager,31] - ====关闭后台任务任务线程池====

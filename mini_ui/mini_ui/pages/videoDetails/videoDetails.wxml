@@ -1,0 +1,41 @@
+<view class="video">
+  <video src="{{museum.video}}" autoplay="autoplay"></video>
+</view>
+<view class="details">
+  <view>
+    <view class="item-title">{{museum.name}}</view>
+    <view class="item-subtitle">{{museum.tittle}}</view>
+    <view class="item-num">
+      <image src="../../assets/icon/eyes.png" alt="" mode="widthFix"></image>
+      {{museum.count}}
+    </view>
+  </view>
+  <view class="scenic" wx:if="{{!show}}" bindtap="goList">
+    更多视频
+  </view>
+</view>
+<view class="museum" wx:if="{{show}}">
+  <view class="more" bindtap="goList">更多精彩内容
+  <image src="../../assets/icon/more.png" mode="heightFix" ></image>
+  </view>
+  <view class="museum-data">
+    <view wx:for="{{museumList}}" class="museum-item">
+      <image src="{{item.cover}}" alt="" bindtap="gomuseum" data-index="{{item.id}}"></image>
+      <view class="item-title ellipsis">{{item.name}}</view>
+      <view class="item-subtitle ellipsis">{{item.tittle}}</view>
+      <view class="item-num">
+        <image src="../../assets/icon/eyes.png" alt="" mode="widthFix"></image>
+        {{item.count}}
+      </view>
+    </view>
+  </view>
+</view>
+<view class="museum1" wx:else>
+  <view class="museum1-data">
+    <view wx:for="{{museumList}}" class="museum1-item">
+      <image src="{{item.cover}}" alt="" bindtap="gomuseum" data-index="{{item.id}}"></image>
+      <view class="item-title ellipsis">{{item.name}}</view>
+      <view class="item-subtitle ellipsis">{{item.tittle}}</view>
+    </view>
+  </view>
+</view>

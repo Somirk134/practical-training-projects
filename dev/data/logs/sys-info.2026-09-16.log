@@ -1,0 +1,120 @@
+08:57:10.388 [main] INFO  c.r.RuoYiApplication - [logStarting,50] - Starting RuoYiApplication on WIN-GK49R5FLQ25 with PID 28444 (E:\shixun\shixun-server\ruoyi-admin\target\classes started by admin in E:\shixun)
+08:57:10.391 [main] INFO  c.r.RuoYiApplication - [logStartupProfileInfo,652] - The following profiles are active: dev
+08:57:11.979 [main] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Initializing ProtocolHandler ["http-nio-8020"]
+08:57:11.987 [main] INFO  o.a.c.c.StandardService - [log,173] - Starting service [Tomcat]
+08:57:11.987 [main] INFO  o.a.c.c.StandardEngine - [log,173] - Starting Servlet engine: [Apache Tomcat/9.0.38]
+08:57:12.177 [main] INFO  o.a.c.c.C.[.[.[/] - [log,173] - Initializing Spring embedded WebApplicationContext
+08:57:13.479 [main] INFO  c.a.d.p.DruidDataSource - [init,991] - {dataSource-1} inited
+08:57:13.642 [main] INFO  i.l.c.EpollProvider - [<clinit>,68] - Starting without optional epoll library
+08:57:13.643 [main] INFO  i.l.c.KqueueProvider - [<clinit>,70] - Starting without optional kqueue library
+08:57:13.757 [main] INFO  c.a.d.p.DruidDataSource - [close,1928] - {dataSource-1} closed
+08:57:13.879 [main] INFO  o.a.c.c.StandardService - [log,173] - Stopping service [Tomcat]
+08:57:22.016 [main] INFO  c.r.RuoYiApplication - [logStarting,50] - Starting RuoYiApplication on WIN-GK49R5FLQ25 with PID 30324 (E:\shixun\shixun-server\ruoyi-admin\target\classes started by admin in E:\shixun)
+08:57:22.018 [main] INFO  c.r.RuoYiApplication - [logStartupProfileInfo,652] - The following profiles are active: dev
+08:57:23.420 [main] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Initializing ProtocolHandler ["http-nio-8020"]
+08:57:23.427 [main] INFO  o.a.c.c.StandardService - [log,173] - Starting service [Tomcat]
+08:57:23.427 [main] INFO  o.a.c.c.StandardEngine - [log,173] - Starting Servlet engine: [Apache Tomcat/9.0.38]
+08:57:23.526 [main] INFO  o.a.c.c.C.[.[.[/] - [log,173] - Initializing Spring embedded WebApplicationContext
+08:57:24.528 [main] INFO  c.a.d.p.DruidDataSource - [init,991] - {dataSource-1} inited
+08:57:24.659 [main] INFO  i.l.c.EpollProvider - [<clinit>,68] - Starting without optional epoll library
+08:57:24.659 [main] INFO  i.l.c.KqueueProvider - [<clinit>,70] - Starting without optional kqueue library
+08:57:25.114 [main] INFO  o.q.i.StdSchedulerFactory - [instantiate,1220] - Using default implementation for ThreadExecutor
+08:57:25.123 [main] INFO  o.q.c.SchedulerSignalerImpl - [<init>,61] - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+08:57:25.123 [main] INFO  o.q.c.QuartzScheduler - [<init>,229] - Quartz Scheduler v.2.3.2 created.
+08:57:25.127 [main] INFO  o.q.c.QuartzScheduler - [initialize,294] - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'RuoyiScheduler' with instanceId 'WIN-GK49R5FLQ251789520245115'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 20 threads.
+  Using job-store 'org.springframework.scheduling.quartz.LocalDataSourceJobStore' - which supports persistence. and is clustered.
+
+08:57:25.127 [main] INFO  o.q.i.StdSchedulerFactory - [instantiate,1374] - Quartz scheduler 'RuoyiScheduler' initialized from an externally provided properties instance.
+08:57:25.127 [main] INFO  o.q.i.StdSchedulerFactory - [instantiate,1378] - Quartz scheduler version: 2.3.2
+08:57:25.128 [main] INFO  o.q.c.QuartzScheduler - [setJobFactory,2293] - JobFactory set to: org.springframework.scheduling.quartz.AdaptableJobFactory@1a1c308b
+08:57:26.052 [main] INFO  s.d.s.w.PropertySourcedRequestMappingHandlerMapping - [initHandlerMethods,69] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+08:57:26.742 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - [start,160] - Context refreshed
+08:57:26.751 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - [start,163] - Found 1 custom documentation plugin(s)
+08:57:26.752 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - [start,169] - Skipping initializing disabled plugin bean swagger v2.0
+08:57:26.759 [main] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Starting ProtocolHandler ["http-nio-8020"]
+08:57:26.771 [main] INFO  c.r.RuoYiApplication - [logStarted,59] - Started RuoYiApplication in 5.01 seconds (JVM running for 5.528)
+08:57:27.775 [Quartz Scheduler [RuoyiScheduler]] INFO  o.q.c.QuartzScheduler - [start,547] - Scheduler RuoyiScheduler_$_WIN-GK49R5FLQ251789520245115 started.
+08:57:39.879 [http-nio-8020-exec-1] INFO  o.a.c.c.C.[.[.[/] - [log,173] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+08:57:40.091 [schedule-pool-1] INFO  sys-user - [run,54] - [127.0.0.1]内网IP[local-dev-openid][Success][登录成功]
+08:57:40.323 [http-nio-8020-exec-1] INFO  c.r.c.f.HttpTraceLogFilter - [doFilter,82] - Http trace log: {"method":"GET","parameterMap":"{\"code\":[\"0c3D1nFa15WjrM0SWYGa19Sszs0D1nFW\"]}","path":"/wx/user/wx494f0a548b792f1a/login","requestBody":"","responseBody":"{\"success\":true,\"msg\":\"succeed\",\"message\":null,\"data\":{\"sessionKey\":\"local-dev-session-key\",\"openid\":\"local-dev-openid\",\"unionid\":null,\"token\":\"eyJhbGciOiJIUzUxMiJ9.eyJsb2dpbl91c2VyX2tleSI6IjA4NjIxN2MxLWNkYmQtNGVmYS1iNjhhLTIwZDA3MzA1YzA1MiJ9.yeh9zxOHE3M9qpFP83bme4uOEQ83NVqqA1LD8xRGAJeNXf8R6ae9QzYmye-aA-e0suiDgnLf8sHIsvnA1Ds7Lg\",\"firstLogin\":true},\"code\":200,\"timestamp\":\"2026-09-16 08:57:40\"}","starttime":"2026-09-16T08:57:39.890507800","status":200,"time":"2026-09-16T08:57:40.319587","timeTaken":427}
+08:57:40.363 [http-nio-8020-exec-2] INFO  c.r.c.f.HttpTraceLogFilter - [doFilter,82] - Http trace log: {"method":"GET","parameterMap":"{}","path":"/travel/slideshow/random","requestBody":"","responseBody":"{\"success\":true,\"msg\":\"succeed\",\"message\":null,\"data\":{\"createBy\":\"1\",\"createTime\":\"2025-09-29 07:03:13\",\"id\":\"727649349101948928\",\"pictureUrl\":\"https://ar-travel.1jiaohu.com/files/20250929/da5a44d0-c610-4b83-9d32-1fb2b62478d8e928a24b1f9645883f54aba5c377b00e.jpg\",\"status\":1},\"code\":200,\"timestamp\":\"2026-09-16 08:57:40\"}","starttime":"2026-09-16T08:57:40.329676500","status":200,"time":"2026-09-16T08:57:40.363274700","timeTaken":34}
+08:57:40.415 [http-nio-8020-exec-4] INFO  c.r.c.f.HttpTraceLogFilter - [doFilter,82] - Http trace log: {"method":"GET","parameterMap":"{\"status\":[\"1\"]}","path":"/activ/list","requestBody":"","responseBody":"{\"success\":true,\"msg\":\"成功\",\"message\":null,\"data\":[{\"createBy\":\"1\",\"createTime\":\"2025-09-29 07:34:47\",\"id\":\"727657295454146560\",\"background\":\"https://ar-travel-file.1jiaohu.com/resource/20260326/5732b098ecc74b34a81de36cf26337ec.jpg\",\"name\":\"1\",\"type\":2,\"url\":\"1\",\"status\":1},{\"createBy\":\"1\",\"createTime\":\"2026-03-26 09:37:09\",\"id\":\"792193128064094208\",\"background\":\"https://ar-travel-file.1jiaohu.com/resource/20260326/dd84d6799d4a4adcbe9fb6eeb6c5e03a.jpg\",\"name\":\"2\",\"type\":2,\"url\":\"1\",\"status\":1},{\"createBy\":\"1\",\"createTime\":\"2026-03-26 09:37:19\",\"id\":\"792193168660762624\",\"background\":\"https://ar-travel-file.1jiaohu.com/resource/20260326/9ef868eeaaf841de854967813ea6caf8.jpg\",\"name\":\"1\",\"type\":1,\"url\":\"1\",\"status\":1}],\"code\":200,\"timestamp\":\"2026-09-16 08:57:40\"}","starttime":"2026-09-16T08:57:40.334675700","status":200,"time":"2026-09-16T08:57:40.414716600","timeTaken":80}
+08:57:40.419 [http-nio-8020-exec-3] INFO  c.r.c.f.HttpTraceLogFilter - [doFilter,82] - Http trace log: {"method":"POST","parameterMap":"{\"eventType\":[\"1\"],\"source\":[\"首页\"],\"pageName\":[\"pages/index/index\"]}","path":"/views/insertViews","requestBody":"eventType=1&source=%E9%A6%96%E9%A1%B5&pageName=pages%2Findex%2Findex","responseBody":"{\"success\":true,\"msg\":\"succeed\",\"message\":null,\"data\":1,\"code\":200,\"timestamp\":\"2026-09-16 08:57:40\"}","starttime":"2026-09-16T08:57:40.332660200","status":200,"time":"2026-09-16T08:57:40.419652400","timeTaken":87}
+08:57:48.651 [http-nio-8020-exec-5] INFO  c.r.c.f.HttpTraceLogFilter - [doFilter,82] - Http trace log: {"method":"GET","parameterMap":"{}","path":"/travel/backstage/getCoverPicture/0","requestBody":"","responseBody":"{\"success\":true,\"msg\":\"succeed\",\"message\":null,\"data\":\"https://ar-travel-file.1jiaohu.com/resource/20260326/bae2b181f1ee40549b708e6f3c88a80a.jpg\",\"code\":200,\"timestamp\":\"2026-09-16 08:57:48\"}","starttime":"2026-09-16T08:57:48.630214600","status":200,"time":"2026-09-16T08:57:48.651328900","timeTaken":21}
+08:58:00.029 [http-nio-8020-exec-6] INFO  c.p.t.s.TravelService - [scanthing,246] - 图片大小:5065KB，压缩后大小:579KB
+08:58:00.568 [http-nio-8020-exec-6] INFO  c.b.a.c.BaseClient - [getAccessToken,199] - get access_token success. current state: STATE_AIP_AUTH_OK
+08:58:02.006 [http-nio-8020-exec-6] INFO  c.p.t.s.BaiduAIService - [imageSearch,76] - 相似图片搜索，响应内容:{
+  "log_id": 2100026354245929536,
+  "error_msg": "recognize error",
+  "error_code": 216630
+}
+08:58:02.014 [http-nio-8020-exec-6] INFO  c.r.c.f.HttpTraceLogFilter - [doFilter,82] - Http trace log: {"method":"POST","parameterMap":"{\"tag\":[\"1\"],\"source\":[\"拍照识别\"],\"sourceDetail\":[\"pages/rBuild/rBuild\"],\"long\":[\"113.264435\"],\"lat\":[\"23.129163\"]}","path":"/travel/scanthing","requestBody":"","responseBody":"{\"msg\":\"JSONObject[\\\"result_num\\\"] not found.\",\"code\":500}","starttime":"2026-09-16T08:57:59.478090","status":200,"time":"2026-09-16T08:58:02.014760300","timeTaken":2536}
+09:12:13.663 [lettuce-nioEventLoop-4-1] INFO  i.l.c.p.CommandHandler - [log,217] - null Unexpected exception during request: java.net.SocketException: Connection reset
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:394)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:426)
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:253)
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1133)
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:350)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:714)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:650)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:576)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:493)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:989)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+09:12:13.773 [lettuce-eventExecutorLoop-1-14] INFO  i.l.c.p.ConnectionWatchdog - [log,171] - Reconnecting, last destination was /127.0.0.1:6379
+09:18:45.863 [main] INFO  c.r.RuoYiApplication - [logStarting,50] - Starting RuoYiApplication on WIN-GK49R5FLQ25 with PID 6332 (E:\shixun\shixun-server\ruoyi-admin\target\classes started by admin in E:\shixun)
+09:18:45.866 [main] INFO  c.r.RuoYiApplication - [logStartupProfileInfo,652] - The following profiles are active: dev
+09:18:48.538 [main] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Initializing ProtocolHandler ["http-nio-8020"]
+09:18:48.546 [main] INFO  o.a.c.c.StandardService - [log,173] - Starting service [Tomcat]
+09:18:48.547 [main] INFO  o.a.c.c.StandardEngine - [log,173] - Starting Servlet engine: [Apache Tomcat/9.0.38]
+09:18:48.702 [main] INFO  o.a.c.c.C.[.[.[/] - [log,173] - Initializing Spring embedded WebApplicationContext
+09:18:50.258 [main] INFO  c.a.d.p.DruidDataSource - [init,991] - {dataSource-1} inited
+09:18:50.496 [main] INFO  i.l.c.EpollProvider - [<clinit>,68] - Starting without optional epoll library
+09:18:50.497 [main] INFO  i.l.c.KqueueProvider - [<clinit>,70] - Starting without optional kqueue library
+09:18:50.669 [main] INFO  c.a.d.p.DruidDataSource - [close,1928] - {dataSource-1} closed
+09:18:50.785 [main] INFO  o.a.c.c.StandardService - [log,173] - Stopping service [Tomcat]
+09:19:11.223 [main] INFO  c.r.RuoYiApplication - [logStarting,50] - Starting RuoYiApplication on WIN-GK49R5FLQ25 with PID 29016 (E:\shixun\shixun-server\ruoyi-admin\target\classes started by admin in E:\shixun)
+09:19:11.224 [main] INFO  c.r.RuoYiApplication - [logStartupProfileInfo,652] - The following profiles are active: dev
+09:19:12.657 [main] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Initializing ProtocolHandler ["http-nio-8020"]
+09:19:12.664 [main] INFO  o.a.c.c.StandardService - [log,173] - Starting service [Tomcat]
+09:19:12.665 [main] INFO  o.a.c.c.StandardEngine - [log,173] - Starting Servlet engine: [Apache Tomcat/9.0.38]
+09:19:12.776 [main] INFO  o.a.c.c.C.[.[.[/] - [log,173] - Initializing Spring embedded WebApplicationContext
+09:19:13.919 [main] INFO  c.a.d.p.DruidDataSource - [init,991] - {dataSource-1} inited
+09:19:14.093 [main] INFO  i.l.c.EpollProvider - [<clinit>,68] - Starting without optional epoll library
+09:19:14.093 [main] INFO  i.l.c.KqueueProvider - [<clinit>,70] - Starting without optional kqueue library
+09:19:14.650 [main] INFO  o.q.i.StdSchedulerFactory - [instantiate,1220] - Using default implementation for ThreadExecutor
+09:19:14.663 [main] INFO  o.q.c.SchedulerSignalerImpl - [<init>,61] - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+09:19:14.663 [main] INFO  o.q.c.QuartzScheduler - [<init>,229] - Quartz Scheduler v.2.3.2 created.
+09:19:14.668 [main] INFO  o.q.c.QuartzScheduler - [initialize,294] - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'RuoyiScheduler' with instanceId 'WIN-GK49R5FLQ251789521554651'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 20 threads.
+  Using job-store 'org.springframework.scheduling.quartz.LocalDataSourceJobStore' - which supports persistence. and is clustered.
+
+09:19:14.668 [main] INFO  o.q.i.StdSchedulerFactory - [instantiate,1374] - Quartz scheduler 'RuoyiScheduler' initialized from an externally provided properties instance.
+09:19:14.668 [main] INFO  o.q.i.StdSchedulerFactory - [instantiate,1378] - Quartz scheduler version: 2.3.2
+09:19:14.670 [main] INFO  o.q.c.QuartzScheduler - [setJobFactory,2293] - JobFactory set to: org.springframework.scheduling.quartz.AdaptableJobFactory@56a6aadb
+09:19:15.795 [main] INFO  s.d.s.w.PropertySourcedRequestMappingHandlerMapping - [initHandlerMethods,69] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+09:19:16.590 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - [start,160] - Context refreshed
+09:19:16.600 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - [start,163] - Found 1 custom documentation plugin(s)
+09:19:16.601 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - [start,169] - Skipping initializing disabled plugin bean swagger v2.0
+09:19:16.609 [main] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Starting ProtocolHandler ["http-nio-8020"]
+09:19:16.622 [main] INFO  c.r.RuoYiApplication - [logStarted,59] - Started RuoYiApplication in 5.667 seconds (JVM running for 6.338)
+09:19:17.624 [Quartz Scheduler [RuoyiScheduler]] INFO  o.q.c.QuartzScheduler - [start,547] - Scheduler RuoyiScheduler_$_WIN-GK49R5FLQ251789521554651 started.
+10:32:11.378 [Thread-3] INFO  o.q.c.QuartzScheduler - [standby,585] - Scheduler RuoyiScheduler_$_WIN-GK49R5FLQ251789521554651 paused.
+10:32:11.384 [Thread-3] INFO  o.q.c.QuartzScheduler - [shutdown,666] - Scheduler RuoyiScheduler_$_WIN-GK49R5FLQ251789521554651 shutting down.
+10:32:11.384 [Thread-3] INFO  o.q.c.QuartzScheduler - [standby,585] - Scheduler RuoyiScheduler_$_WIN-GK49R5FLQ251789521554651 paused.
+10:32:11.384 [Thread-3] INFO  o.q.c.QuartzScheduler - [shutdown,740] - Scheduler RuoyiScheduler_$_WIN-GK49R5FLQ251789521554651 shutdown complete.
+10:32:11.385 [Thread-3] INFO  sys-user - [shutdownAsyncManager,31] - ====关闭后台任务任务线程池====
+10:32:11.389 [Thread-3] INFO  c.a.d.p.DruidDataSource - [close,1928] - {dataSource-1} closed

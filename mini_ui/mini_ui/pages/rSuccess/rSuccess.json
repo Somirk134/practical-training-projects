@@ -1,0 +1,8 @@
+{
+    "usingComponents": {
+        "mp-html": "/components/mp-html/index",
+        "TabBar": "/components/TabBar/TabBar"
+    },
+    "navigationStyle": "custom",
+    "navigationBarTitleText": "建筑可阅读"
+}

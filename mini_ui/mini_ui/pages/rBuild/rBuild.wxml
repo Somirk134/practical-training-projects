@@ -1,0 +1,77 @@
+<view class="container0 bg" style="padding-top:0">
+  <load wx:if="{{isload}}" mask="{{0.7}}" />
+  <swiper autoplay="{{autoplay}}" wx-if="{{activity.length!=0}}" style="height:{{swiperH}}px">
+    <swiper-item wx:for="{{activity}}" wx:for-item="item" wx:key="id">
+      <image src="{{item.background}}" mode="widthFix" style="width:100%;" bindtap="goactivity"   bindload="getImageHeight" data-index="{{item}}"></image>
+    </swiper-item>
+  </swiper>
+  <view wx:if="{{isActi}}" bindtap="acti" class="activi">
+		<image mode="heightFix" style="height:30rpx ;margin-left:30rpx;  " src="../../assets/icon/7.png" />
+		<text>{{activ}}</text>
+		<image mode="heightFix" class="arrow" src="../../assets/icon/jiantou.png" style="margin-right:30rpx" />
+	</view>
+  <view class="museum">
+    <view class="museum-text">
+      <view class="museum-title">热剧游山农大</view>
+      <view class="museum-more" bindtap="gomuseumList">查看全部
+        <image src="../../assets/icon/more.png" mode="heightFix"></image>
+      </view>
+    </view>
+    <view class="museum-data">
+      <view wx:for="{{museumList}}" wx:key="id" class="museum-item">
+        <image src="{{item.cover}}" alt="" bindtap="gomuseum" data-index="{{item.id}}"></image>
+        <view class="item-title ellipsis">{{item.name}}</view>
+        <view class="item-subtitle ellipsis">{{item.tittle}}</view>
+        <view class="item-num">
+          <image src="../../assets/icon/eyes.png" alt="" mode="widthFix"></image>
+          {{item.count}}
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="picture container1" bindtap="upPicture">
+    <image src="{{rpic}}" />
+    <view class="container3">
+      <text class='iconfont icon-paizhao' style='font-size:32px; color: #1A1A1A;' />
+      <text>拍照识别</text>
+    </view>
+  </view>
+  <view class="note">
+    <view>
+      拍照时请放大单个建筑或建筑门牌、铜牌、相关文创产品也行哟！
+    </view>
+  </view>
+  <canvas type="2d" id="attendCanvasId" style="position:fixed;top:-1333px;left:1222px;width:100px;height:150px" class='myCanvas' />
+  <view class="picture container1" bindtap="intoRead">
+    <image src="{{rlist}}" />
+    <view class="container3">
+      <text class='iconfont icon-jianzhu' style='font-size:32px;' />
+      <text>进入建筑可阅读</text>
+    </view>
+  </view>
+
+  <view style="color:#A6A6A6;font-size:12px;width:100%;text-align:center; margin-top: 30rpx;" class="{{stylelist}}">
+    技术支持@碰撞科技
+  </view>
+  <view class="getuser" wx:if="{{proshow}}">
+    <view class="getuser-inner">
+      <image src="../../assets/icon/gologo.png" mode="widthFix"></image>
+      <view style="display:flex">
+        <button class="nosumbit" style="width:200rpx;" bindtap="nosumbit">取消</button>
+        <button open-type="getPhoneNumber" bindgetphonenumber="getPhoneNumber" style="width:200rpx" class="yessumbit" bindtap="nosumbit">登录</button>
+
+      </view>
+    </view>
+  </view>
+  <view class="getuser" wx:if="{{activityshow}}">
+    <view class="getuser-inner">
+      <image src="../../assets/icon/gologo.png" mode="widthFix"></image>
+      <view style="display:flex">
+        <button class="nosumbit1" style="width:200rpx;" bindtap="nosumbit1">取消</button>
+        <button open-type="getPhoneNumber" bindgetphonenumber="getPhoneNumber1" style="width:200rpx" class="yessumbit" bindtap="nosumbit1">登录</button>
+
+      </view>
+    </view>
+  </view>
+</view>
